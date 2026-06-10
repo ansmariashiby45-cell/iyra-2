@@ -1,0 +1,6 @@
+{
+  "name": "Iyra Ethereal Luxury",
+  "description": "An exquisite collection of high-end, hand-crafted jewelry and celestial-inspired aesthetic designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
